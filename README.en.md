@@ -4,11 +4,11 @@
 
 📦 [Download latest release](https://github.com/wandernewbie/affinity-insert-filename/releases/latest)
 
-This script for Affinity by Canva replaces the contents of a selected text object with the name of the open document.
+This script for Affinity by Canva replaces the contents of a selected text object with the filename, including extension, of the saved document.
 
 ## Compatibility
 
-The script was developed with Affinity 3.3.3. Other versions have yet to be tested.
+The script was developed with Affinity 3.3.4. Other versions have yet to be tested.
 
 ## Installation
 
@@ -22,6 +22,7 @@ The script was developed with Affinity 3.3.3. Other versions have yet to be test
 1. Open your document in Affinity.
 2. Select one text object. Any existing text in that object will be replaced.
 3. Run **Insert Filename** from the **Scripts** panel.
+4. The selected text is replaced with the saved document's filename, including its extension. Unsaved and read-only documents, and text flows linked across multiple frames, are not supported.
 
 ## Source code
 
